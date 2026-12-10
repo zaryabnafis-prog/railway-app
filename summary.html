@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NordRail – Booking summary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a href="index.html" class="logo">NordRail</a>
+        <nav>
+            <ol class="steps">
+                <li class="step done"><a href="index.html">1. Search</a></li>
+                <li class="step done"><a href="details.html">2. Details</a></li>
+                <li class="step active">3. Summary</li>
+            </ol>
+        </nav>
+    </header>
+
+    <main class="container">
+        <a href="details.html" class="back-link">← Back to ticket selection</a>
+        <h1>Booking summary</h1>
+        <p class="results-info">Please check your booking before continuing to payment.</p>
+
+        <div class="summary-layout">
+            <div>
+                <section class="card">
+                    <h2>Journey</h2>
+                    <ul class="info-list">
+                        <li>Route <span>Helsinki → Oulu</span></li>
+                        <li>Date <span>Fri 18 Dec 2026</span></li>
+                        <li>Train <span>S 45 Pendolino · Direct</span></li>
+                        <li>Departure <span>09:12 Helsinki</span></li>
+                        <li>Arrival <span>14:55 Oulu</span></li>
+                        <li>Duration <span>5 h 43 min</span></li>
+                        <li>Seats <span>Car 5, seats 42 and 43</span></li>
+                    </ul>
+                </section>
+
+                <section class="card">
+                    <h2>Passengers</h2>
+                    <ul class="passengers">
+                        <li>Elina Koski <span>Adult · Economy</span></li>
+                        <li>Leo Koski <span>Child (7–16) · Economy</span></li>
+                    </ul>
+                </section>
+
+                <section class="card">
+                    <h2>Contact details</h2>
+                    <ul class="info-list">
+                        <li>Name <span>Elina Koski</span></li>
+                        <li>Email <span>elina.koski@example.com</span></li>
+                        <li>Phone <span>+358 40 123 4567</span></li>
+                    </ul>
+                </section>
+            </div>
+
+            <section class="card">
+                <h2>Price</h2>
+                <table class="price-table">
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th class="amount">Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Adult, Economy</td>
+                            <td class="amount">€72.40</td>
+                        </tr>
+                        <tr>
+                            <td>Child (7–16), Economy</td>
+                            <td class="amount">€36.20</td>
+                        </tr>
+                        <tr>
+                            <td>Seat reservations (2)</td>
+                            <td class="amount">€0.00</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td>Total</td>
+                            <td class="amount">€108.60</td>
+                        </tr>
+                    </tfoot>
+                </table>
+                <a href="#" class="btn-primary btn-full">Continue to payment</a>
+            </section>
+        </div>
+    </main>
+</body>
+</html>

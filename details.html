@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NordRail – Journey details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a href="index.html" class="logo">NordRail</a>
+        <nav>
+            <ol class="steps">
+                <li class="step done"><a href="index.html">1. Search</a></li>
+                <li class="step active">2. Details</li>
+                <li class="step">3. Summary</li>
+            </ol>
+        </nav>
+    </header>
+
+    <main class="container">
+        <a href="index.html" class="back-link">← Back to results</a>
+        <h1>Helsinki → Oulu</h1>
+        <p class="results-info">Fri 18 Dec 2026 · S 45 Pendolino · 09:12 → 14:55 · 5 h 43 min · Direct</p>
+
+        <div class="details-layout">
+            <section class="card">
+                <h2>Route and stops</h2>
+                <ol class="stops">
+                    <li class="main-stop"><span class="stop-time">09:12</span> Helsinki</li>
+                    <li><span class="stop-time">09:17</span> Pasila</li>
+                    <li><span class="stop-time">09:26</span> Tikkurila</li>
+                    <li><span class="stop-time">10:41</span> Tampere</li>
+                    <li><span class="stop-time">11:54</span> Seinäjoki</li>
+                    <li><span class="stop-time">13:18</span> Kokkola</li>
+                    <li class="main-stop"><span class="stop-time">14:55</span> Oulu</li>
+                </ol>
+            </section>
+
+            <div>
+                <section class="card">
+                    <h2>Passengers</h2>
+                    <ul class="passengers">
+                        <li>Elina Koski <span>Adult</span></li>
+                        <li>Leo Koski <span>Child (7–16)</span></li>
+                    </ul>
+                </section>
+
+                <section class="card">
+                    <h2>Choose your ticket</h2>
+
+                    <label class="ticket">
+                        <input type="radio" name="ticket">
+                        <span class="ticket-name">Saver</span>
+                        <span class="ticket-price">€86.85</span>
+                        <span class="ticket-terms">Non-refundable · No changes</span>
+                    </label>
+
+                    <label class="ticket selected">
+                        <input type="radio" name="ticket" checked>
+                        <span class="ticket-name">Economy</span>
+                        <span class="ticket-price">€108.60</span>
+                        <span class="ticket-terms">Free changes until departure · Refund with €5 fee</span>
+                    </label>
+
+                    <label class="ticket">
+                        <input type="radio" name="ticket">
+                        <span class="ticket-name">Extra</span>
+                        <span class="ticket-price">€144.60</span>
+                        <span class="ticket-terms">Fully refundable · Extra legroom · Free coffee and tea</span>
+                    </label>
+                </section>
+
+                <a href="summary.html" class="btn-primary">Continue to summary</a>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

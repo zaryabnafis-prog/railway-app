@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>NordRail – Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <a href="index.html" class="logo">NordRail</a>
+        <nav>
+            <ol class="steps">
+                <li class="step active">1. Search</li>
+                <li class="step">2. Details</li>
+                <li class="step">3. Summary</li>
+            </ol>
+        </nav>
+    </header>
+    <main class="container">
+        <section class="search-box">
+            <h1>Find your train</h1>
+            <form class="search-form">
+                <div class="field">
+                    <label for="from">From</label>
+                    <input type="text" id="from" value="Helsinki">
+                </div>
+                <div class="field">
+                    <label for="to">To</label>
+                    <input type="text" id="to" value="Oulu">
+                </div>
+                <div class="field">
+                    <label for="date">Date</label>
+                    <input type="text" id="date" value="Fri 18 Dec 2026">
+                </div>
+                <div class="field">
+                    <label for="passengers">Passengers</label>
+                    <input type="text" id="passengers" value="1 adult, 1 child">
+                </div>
+                <button type="button" class="btn-primary">Search</button>
+            </form>
+        </section>
+        <section class="results">
+            <h2>Helsinki → Oulu · Fri 18 Dec 2026</h2>
+            <p class="results-info">3 connections found · Economy prices for 1 adult and 1 child</p>
+
+            <article class="connection">
+                <div class="times">
+                    <span class="time">07:12 → 13:24</span>
+                    <span class="train">IC 21 · InterCity</span>
+                </div>
+                <div class="duration">6 h 12 min</div>
+                <div class="changes">Direct</div>
+                <div class="price">€83.40</div>
+                <a href="details.html" class="btn-secondary">Select</a>
+            </article>
+
+            <article class="connection selected">
+                <div class="times">
+                    <span class="time">09:12 → 14:55</span>
+                    <span class="train">S 45 · Pendolino</span>
+                </div>
+                <div class="duration">5 h 43 min</div>
+                <div class="changes">Direct</div>
+                <div class="price">€108.60</div>
+                <a href="details.html" class="btn-secondary">Select</a>
+            </article>
+
+            <article class="connection">
+                <div class="times">
+                    <span class="time">11:05 → 18:02</span>
+                    <span class="train">IC 61 + IC 27 · InterCity</span>
+                </div>
+                <div class="duration">6 h 57 min</div>
+                <div class="changes">1 change (Tampere)</div>
+                <div class="price">€74.85</div>
+                <a href="details.html" class="btn-secondary">Select</a>
+            </article>
+        </section>
+    </main>
+</body>
+
+</html>
